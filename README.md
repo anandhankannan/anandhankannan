@@ -33,6 +33,19 @@ My experience spans global technology delivery, UK and European regional transfo
 - Led enterprise platform evaluations and strategic vendor engagements.
 - Drove technology adoption across global banking environments.
 
+## Publications & Industry Thought Leadership
+
+Published articles exploring regulatory technology, enterprise CLM architecture, regulation-as-code and digital banking transformation across international financial and technology publications.
+
+| Published Article | Publication |
+|---|---|
+| [How to Enforce One Compliance Standard Across 50+ Jurisdictions Without Losing Local Flexibility](https://www.europeanbusinessreview.com/how-to-enforce-one-compliance-standard-across-50-jurisdictions-without-losing-local-flexibility/) | The European Business Review |
+| [How to Turn Regulation Into Code: A Practical Blueprint for Policy-as-Code](https://worldfinancialreview.com/how-to-turn-regulation-into-code-a-practical-blueprint-for-policy-as-code/) | The World Financial Review |
+| [What Compliance Needs to Explain to Ops, Tech, and Front-Office Before Launching a CLM Platform](https://techbullion.com/what-compliance-needs-to-explain-to-ops-tech-and-front-office-before-launching-a-clm-platform/) | TechBullion |
+| [Seven Ways Banks Break Their Own Compliance Software](https://www.europeanfinancialreview.com/seven-ways-banks-break-their-own-compliance-software/) | The European Financial Review |
+| [Why Your Compliance Team Should Think Like Engineers](https://techbullion.com/why-your-compliance-team-should-think-like-engineers/) | TechBullion |
+| [What Separates Fast Fintechs from Slow Banks](https://www.retailbankerinternational.com/comment/what-separates-fast-fintechs-slow-banks/) | Retail Banker International |
+
 ## Current Focus
 
 - AI-orchestrated Client Lifecycle Management
@@ -41,15 +54,6 @@ My experience spans global technology delivery, UK and European regional transfo
 - Enterprise CLM architecture and modernisation
 - Responsible AI in regulated financial services
 
-## Thought Leadership
-
-Published industry articles exploring:
-
-- Enforcing global compliance standards while retaining local flexibility
-- Translating regulatory policies into executable code
-- Designing effective enterprise CLM platforms
-- Digital compliance transformation
-- Engineering-led approaches to regulatory technology
 
 ## About This Portfolio
 
