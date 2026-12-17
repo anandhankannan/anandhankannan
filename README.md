@@ -1,74 +1,60 @@
+
 # Anandhan Kannan
 
-## RegTech | Client Lifecycle Management | Financial Crime Compliance | AI-Enabled Transformation
+### KYC & CLM Technology Delivery Leader
 
-I am a RegTech and financial-services transformation professional with more than 10 years of experience designing and delivering enterprise Client Lifecycle Management (CLM), KYC, tax-compliance, and client-risk platforms within global banking environments.
+Corporate & Institutional Banking | RegTech | Enterprise Transformation | AI-Enabled Compliance
 
-My work focuses on translating complex regulatory requirements into scalable digital capabilities, combining regulatory policy, business process design, technology architecture, workflow orchestration, and automation.
+## About Me
 
-## Professional Focus
+I am a financial services technology and transformation leader with 20+ years of banking experience, including 13+ years in technology delivery, enterprise solution design and regulatory transformation.
 
-I specialise in the design and transformation of financial-services platforms across:
+I specialise in bridging regulatory requirements, business strategy and enterprise technology to deliver scalable Client Lifecycle Management (CLM) platforms.
 
-* Client Lifecycle Management (CLM)
-* Know Your Customer (KYC) and Customer Due Diligence (CDD)
-* Anti-Money Laundering (AML) and Counter-Terrorist Financing (CTF)
-* Client Risk Assessment
-* FATCA and CRS
-* Regulatory Change
-* Policy-as-Code
-* Rules and Decisioning Platforms
-* Intelligent Workflow Orchestration
-* Intelligent Document Processing
-* API-Led Integration
-* SaaS Delivery
-* Digital Transformation
+My experience spans global technology delivery, UK and European regional transformation, and enterprise platform modernisation across Fenergo and Pega.
 
-## Experience and Impact
+## Professional Expertise
 
-I have led and contributed to transformation initiatives that have:
+| Domain | Expertise |
+|---|---|
+| Regulatory Technology | KYC, CDD, AML, Tax Compliance, MiFID |
+| Enterprise Platforms | Fenergo CLM, Pega CLM, Microsoft Dynamics CRM |
+| Technology Leadership | Strategy, Roadmaps, Vendor Evaluation, Delivery Governance |
+| Architecture | API Integration, Workflow Orchestration, Policy-as-Code |
+| AI & Automation | Agentic AI, OCR, Intelligent Document Processing |
+| Delivery Management | Agile, Scrum, Kanban, Jira, Azure DevOps |
 
-* Reduced client onboarding time by 50–70%
-* Standardised compliance decision-making across more than 50 markets
-* Automated data collection, document processing, screening, validation, and risk-assessment workflows
-* Translated regulatory policies into structured rules and executable decisioning capabilities
-* Integrated regulatory controls across complex enterprise client-lifecycle ecosystems
+## Selected Career Highlights
 
-## AI-Orchestrated Client Lifecycle Management
-
-More recently, my focus has expanded into AI-orchestrated CLM models, where specialised capabilities coordinate activities across the client lifecycle, including:
-
-**CRM Data Retrieval → Document Intelligence → Regulatory Screening → Risk Assessment → Decisioning**
-
-The objective is to create a unified and intelligent client journey that reduces duplicate information requests, strengthens regulatory controls, improves auditability, and focuses human intervention on genuine exceptions and higher-risk decisions.
-
-## Technology and Architecture
-
-My work includes:
-
-* Policy-as-Code and Regulation-as-Code
-* Drools and rules-based decisioning
-* Workflow and process orchestration
-* API-led architecture
-* AI and agent orchestration
-* Intelligent document processing
-* Client and regulatory data integration
-* Explainable risk assessment
-* Enterprise SaaS platforms
-
-## Areas of Interest
-
-I am particularly interested in the convergence of artificial intelligence, regulatory technology, and modern platform architecture.
-
-My current areas of interest include AI-enabled CLM, agentic workflow orchestration, explainable compliance decisioning, regulation-as-code, interoperable data platforms, and the application of AI to complex financial-services processes.
+- Led cross-functional technology delivery teams of 40+ members.
+- Delivered multi-country CLM transformation programmes.
+- Modernised client onboarding through digital workflows and API-enabled integrations.
+- Established cross-platform technology support operating models.
+- Led enterprise platform evaluations and strategic vendor engagements.
+- Drove technology adoption across global banking environments.
 
 ## Current Focus
 
-**Working on:** AI-orchestrated CLM and intelligent regulatory workflows
-**Exploring:** Agentic AI, regulation-as-code, explainable decisioning, and intelligent document processing
-**Open to collaboration:** RegTech, CLM, KYC/CDD, financial-crime compliance, and AI-enabled financial-services transformation
-**Areas of discussion:** CLM architecture, KYC/CDD, AML/CTF, FATCA/CRS, client-risk assessment, regulatory change, policy-as-code, Drools, and AI orchestration
+- AI-orchestrated Client Lifecycle Management
+- Regulation-as-Code and explainable decisioning
+- Intelligent identity and document verification
+- Enterprise CLM architecture and modernisation
+- Responsible AI in regulated financial services
 
-## Contact
+## Thought Leadership
 
-**LinkedIn:** [https://www.linkedin.com/in/anandkan/)
+Published industry articles exploring:
+
+- Enforcing global compliance standards while retaining local flexibility
+- Translating regulatory policies into executable code
+- Designing effective enterprise CLM platforms
+- Digital compliance transformation
+- Engineering-led approaches to regulatory technology
+
+## About This Portfolio
+
+This portfolio focuses on independent research, reference architectures, technical demonstrations and professional perspectives on regulatory technology and financial services transformation.
+
+## Connect With Me
+
+[LinkedIn](https://www.linkedin.com/in/anandkan/)
